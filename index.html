@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>عمارة — مطعم على خمس أدوار في وسط البلد</title>
+<meta name="description" content="مطعم مصري في عمارة قديمة وسط البلد. خمس أدوار: الصالة والمنيو، المطبخ المفتوح، السطح، والحجز. اطلع معانا.">
+<meta name="theme-color" content="#0f0b08">
+<meta property="og:title" content="عمارة — مطعم على خمس أدوار في وسط البلد">
+<meta property="og:description" content="خمس أدوار، كل دور له طعمه. اطلع معانا من المدخل للسطح.">
+<meta property="og:image" content="img/hero.webp">
+<link rel="preload" href="fonts/0dd1a6b4b1.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.className+=" js";</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="lift" aria-label="أدوار المطعم">
+  <div class="lift__read"><span id="liftNum">٠</span><small id="liftName">المدخل</small></div>
+  <div class="lift__rail" aria-hidden="true"><i class="lift__cab" id="liftCab"></i></div>
+  <div class="lift__btns">
+    <button class="lift__btn is-on" data-go="floor-0" aria-label="الدور الأرضي — المدخل">٠<em>المدخل</em></button>
+    <button class="lift__btn" data-go="floor-1" aria-label="الدور الأول — الصالة والمنيو">١<em>الصالة والمنيو</em></button>
+    <button class="lift__btn" data-go="floor-2" aria-label="الدور التاني — المطبخ المفتوح">٢<em>المطبخ المفتوح</em></button>
+    <button class="lift__btn" data-go="floor-3" aria-label="الدور التالت — السطح">٣<em>السطح</em></button>
+    <button class="lift__btn" data-go="floor-4" aria-label="الدور الرابع — الحجز">٤<em>الحجز</em></button>
+  </div>
+</nav>
+
+<header class="floor entry" id="floor-0" data-floor="0" data-name="المدخل">
+  <img class="entry__bg" src="img/hero.webp" alt="صالة المطعم وإضاءتها الدافية" fetchpriority="high" width="1800" height="1200">
+  <div class="doors" aria-hidden="true"><i></i><i></i></div>
+  <div class="entry__in">
+    <p class="entry__kicker">مطعم مصري · وسط البلد · القاهرة</p>
+    <h1 class="entry__brand">عمارة</h1>
+    <p class="entry__lede">عمارة قديمة وسط البلد، حوّلناها مطعم. خمس أدوار وكل دور له طعمه: <b>الصالة</b> اللي فيها الغدا والعشا، <b>المطبخ المفتوح</b> اللي بتشوف فيه الأكل بيتعمل قدامك، و<b>السطح</b> اللي بتشوف منه القاهرة كلها.</p>
+    <div class="board">
+      <div class="board__hd"><span>لوحة الأدوار</span><span>٥ أدوار</span></div>
+      <a href="#floor-1" data-go="floor-1"><b>٠١</b><span>الصالة والمنيو</span><small>الغدا والعشا</small></a>
+      <a href="#floor-2" data-go="floor-2"><b>٠٢</b><span>المطبخ المفتوح</span><small>على النار</small></a>
+      <a href="#floor-3" data-go="floor-3"><b>٠٣</b><span>السطح</span><small>قهوة وغروب</small></a>
+      <a href="#floor-4" data-go="floor-4"><b>٠٤</b><span>الحجز</span><small>احجز دورك</small></a>
+    </div>
+    <p class="entry__hint">اطلع معانا
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v15M6 13l6 6 6-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </p>
+  </div>
+</header>
+
+<section class="floor paper" id="floor-1" data-floor="1" data-name="الصالة والمنيو">
+  <div class="wrap">
+    <div class="plate" data-plate>
+      <span class="plate__num">٠١</span>
+      <h2 class="plate__title">الصالة والمنيو</h2>
+      <p class="plate__sub">طاولات خشب، شمع، وأكل مصري بنفس الوصفة من زمان. القايمة بتتغيّر مع الموسم، واللي تحت ده ثابت طول السنة.</p>
+      <div class="plate__doors" aria-hidden="true"><i></i><i></i></div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="carte">
+        <p class="carte__note">الأسعار بالجنيه المصري · القايمة بتتغيّر مع الموسم</p>
+        <div class="carte__col">
+          <div class="course">
+            <h3>المقبلات</h3>
+            <p class="note">بتتقدّم مع عيش بلدي طازة من الفرن</p>
+            <ul>
+              <li class="dish"><span class="dish__n">طعمية عمارة <small>٦ حتت، طحينة وليمون</small></span><i class="dish__dots"></i><span class="dish__p">65</span></li>
+              <li class="dish"><span class="dish__n">بابا غنوج <small>بالبصل والزيت الحار</small></span><i class="dish__dots"></i><span class="dish__p">85</span></li>
+              <li class="dish"><span class="dish__n">ورق عنب</span><i class="dish__dots"></i><span class="dish__p">120</span></li>
+              <li class="dish"><span class="dish__n">سلطة بلدي</span><i class="dish__dots"></i><span class="dish__p">70</span></li>
+              <li class="dish"><span class="dish__n">جبنة بالطماطم المشوية</span><i class="dish__dots"></i><span class="dish__p">110</span></li>
+            </ul>
+          </div>
+          <div class="course">
+            <h3>الأطباق</h3>
+            <p class="note">كل طبق بيتقدّم مع رز أو مكرونة</p>
+            <ul>
+              <li class="dish"><span class="dish__n">كشري عمارة <small>الأرز والمكرونة والعدس والصلصة</small></span><i class="dish__dots"></i><span class="dish__p">110</span></li>
+              <li class="dish"><span class="dish__n">ملوخية بالدجاج</span><i class="dish__dots"></i><span class="dish__p">240</span></li>
+              <li class="dish"><span class="dish__n">فتة لحمة</span><i class="dish__dots"></i><span class="dish__p">360</span></li>
+              <li class="dish"><span class="dish__n">بامية باللحمة</span><i class="dish__dots"></i><span class="dish__p">280</span></li>
+              <li class="dish"><span class="dish__n">حمام محشي</span><i class="dish__dots"></i><span class="dish__p">490</span></li>
+              <li class="dish"><span class="dish__n">رز معمر</span><i class="dish__dots"></i><span class="dish__p">140</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="carte__col">
+          <div class="course">
+            <h3>المشويات</h3>
+            <p class="note">على الفحم، والطلب بياخد ٢٥ دقيقة</p>
+            <ul>
+              <li class="dish"><span class="dish__n">كفتة مشوية</span><i class="dish__dots"></i><span class="dish__p">300</span></li>
+              <li class="dish"><span class="dish__n">ريش ضاني</span><i class="dish__dots"></i><span class="dish__p">520</span></li>
+              <li class="dish"><span class="dish__n">شيش طاووق</span><i class="dish__dots"></i><span class="dish__p">260</span></li>
+              <li class="dish"><span class="dish__n">حمام مشوي</span><i class="dish__dots"></i><span class="dish__p">460</span></li>
+              <li class="dish"><span class="dish__n">كبدة إسكندراني</span><i class="dish__dots"></i><span class="dish__p">240</span></li>
+            </ul>
+          </div>
+          <div class="course">
+            <h3>الحلويات</h3>
+            <p class="note">بتتعمل في المطبخ كل يوم الصبح</p>
+            <ul>
+              <li class="dish"><span class="dish__n">أم علي <small>باللبن والمكسرات</small></span><i class="dish__dots"></i><span class="dish__p">130</span></li>
+              <li class="dish"><span class="dish__n">بسبوسة بالقشطة</span><i class="dish__dots"></i><span class="dish__p">120</span></li>
+              <li class="dish"><span class="dish__n">رز بلبن</span><i class="dish__dots"></i><span class="dish__p">90</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <figure class="menu-art">
+        <img src="img/koshari.webp" alt="مكونات الكشري: الأرز والعدس والمكرونة والصلصة" loading="lazy" width="1000" height="1000">
+        <figcaption>كشري عمارة — الطبق اللي الناس بتيجي مخصوص عشانه.</figcaption>
+        <div class="stamp"><span>وسط البلد<br><b>من ١٩٥٢</b></span></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="floor kitchen" id="floor-2" data-floor="2" data-name="المطبخ المفتوح">
+  <div class="wrap">
+    <div class="plate" data-plate>
+      <span class="plate__num">٠٢</span>
+      <h2 class="plate__title">المطبخ المفتوح</h2>
+      <p class="plate__sub">مفيش باب بينك وبين المطبخ. بتشوف الطلب بيتعمل قدامك على النار، وبيطلع على طاولتك في أقل من عشر دقايق.</p>
+      <div class="plate__doors" aria-hidden="true"><i></i><i></i></div>
+    </div>
+
+    <div class="kitchen__row">
+      <div class="kitchen__txt reveal">
+        <p class="lead">كل حاجة بتتحضّر على نار مفتوحة، والطبق ما بيسبش النار غير لما يبقى جاهز.</p>
+        <p>بننزل السوق كل يوم الصبح، والقايمة بتتحرك على اللي بنلاقيه. اللي مش طازة مش بيتعمل، واللي بيخلص بيخلص.</p>
+        <p>الشيف بيغيّر طبقين كل أسبوع، وبيعمل واحد جديد على حسب اللي الناس طلبته الأسبوع اللي فات.</p>
+        <div class="sig"><i></i><span>المطبخ بيفتح ١٢ الظهر ويقفل ١٢ بالليل</span></div>
+      </div>
+      <div class="kitchen__shot reveal">
+        <img src="img/flame.webp" alt="طاسة على نار مفتوحة في مطبخ المطعم" loading="lazy" width="1000" height="1400">
+      </div>
+    </div>
+
+    <div class="dishes">
+      <article class="dishcard reveal">
+        <img src="img/chops.webp" alt="ريش ضاني مشوية على الفحم" loading="lazy" width="1200" height="900">
+        <span class="dishcard__price">520</span>
+        <div class="dishcard__body">
+          <h4>ريش ضاني على الفحم</h4>
+          <p>بتتقدّم مع بصل مشوي وصلصة دقة</p>
+        </div>
+      </article>
+      <article class="dishcard reveal">
+        <img src="img/chicken.webp" alt="فراخ مشوية مع بصل أحمر" loading="lazy" width="1200" height="800">
+        <span class="dishcard__price">260</span>
+        <div class="dishcard__body">
+          <h4>فراخ مشوية بالبصل الأحمر</h4>
+          <p>بتتقدّم مع عيش بلدي وسلطة خضرا</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="floor roof" id="floor-3" data-floor="3" data-name="السطح">
+  <img class="bg par" src="img/roof.webp" alt="سطح المطعم وقت الغروب" loading="lazy" width="1600" height="1050" data-par="-0.06">
+  <div class="roof__in">
+    <div class="roof__card reveal">
+      <h3>قهوة وغروب</h3>
+      <p>الدور الأخير: هواء، قهوة، والقاهرة تحتك. السطح بيفتح من المغرب لحد ٢ بالليل، والحجز عليه بيبقى قبلها بيوم.</p>
+      <div class="roof__list">
+        <div class="dish"><span class="dish__n">قهوة تركي</span><i class="dish__dots"></i><span class="dish__p">50</span></div>
+        <div class="dish"><span class="dish__n">شاي بالنعناع</span><i class="dish__dots"></i><span class="dish__p">40</span></div>
+        <div class="dish"><span class="dish__n">عصير قصب</span><i class="dish__dots"></i><span class="dish__p">45</span></div>
+        <div class="dish"><span class="dish__n">تمر هندي</span><i class="dish__dots"></i><span class="dish__p">45</span></div>
+      </div>
+      <div class="roof__hours"><span><b>السطح</b> كل يوم · ٦ م — ٢ ص</span><span><b>الصالة</b> ١٢ ظ — ١٢ ص</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="floor reserve" id="floor-4" data-floor="4" data-name="الحجز">
+  <div class="wrap">
+    <div class="plate" data-plate>
+      <span class="plate__num">٠٤</span>
+      <h2 class="plate__title">الحجز</h2>
+      <p class="plate__sub">اختار اليوم والعدد، وابعتلنا الحجز على واتساب وإحنا نأكدلك في نفس اليوم.</p>
+      <div class="plate__doors" aria-hidden="true"><i></i><i></i></div>
+    </div>
+
+    <div class="reserve__grid">
+      <form class="form" id="bookForm" novalidate>
+        <div class="field"><label for="fName">الاسم</label><input id="fName" name="name" type="text" placeholder="اسمك" required></div>
+        <div class="field"><label for="fPhone">الموبايل</label><input id="fPhone" name="phone" type="tel" inputmode="tel" placeholder="01xxxxxxxxx" required></div>
+        <div class="field"><label for="fGuests">عدد الأفراد</label>
+          <select id="fGuests" name="guests">
+            <option value="2">٢</option><option value="3">٣</option><option value="4" selected>٤</option>
+            <option value="5">٥</option><option value="6">٦</option><option value="7">٧</option><option value="8">٨</option>
+            <option value="أكتر من ٨">أكتر من ٨</option>
+          </select>
+        </div>
+        <div class="field"><label for="fDate">اليوم</label><select id="fDate" name="date" required></select></div>
+        <div class="field"><label for="fTime">الساعة</label>
+          <select id="fTime" name="time">
+            <option>١ م</option><option>٢ م</option><option>٣ م</option><option>٤ م</option><option>٥ م</option>
+            <option selected>٦ م</option><option>٧ م</option><option>٨ م</option><option>٩ م</option><option>١٠ م</option><option>١١ م</option>
+          </select>
+        </div>
+        <div class="field"><label for="fFloor">الدور</label>
+          <select id="fFloor" name="floor">
+            <option>الصالة</option><option>السطح</option><option>أي دور فاضي</option>
+          </select>
+        </div>
+        <button class="btn-wa" type="submit">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.5-.6.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5 4.4 2.4 1 2.9.8 3.5.8.5 0 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.2-.2-.4-.3zM12 22a9.9 9.9 0 0 1-5-1.4L3 22l1.5-4A9.9 9.9 0 0 1 3 12 9 9 0 0 1 12 3a9 9 0 0 1 9 9 9 9 0 0 1-9 9z"/></svg>
+          ابعت الحجز على واتساب
+        </button>
+        <p class="form__hint">الحجز بيتأكد بمكالمة أو رسالة من المطعم. للسطح بنأكد قبلها بيوم.</p>
+      </form>
+
+      <div class="contact">
+        <div class="contact__row">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div>
+            <h5>العنوان</h5>
+            <p><a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A7%D9%84%D8%AF%D9%8A%D9%86%D8%8C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9" target="_blank" rel="noopener">٣ شارع عماد الدين، وسط البلد، القاهرة</a><small>الدور الأرضي — العمارة اللي جنبها محل الأنتيكات</small></p>
+          </div>
+        </div>
+        <div class="contact__row">
+          <span class="ic"><svg viewBox="0 0 24 24"><path d="M6.5 3h3l1.5 4-2 1.5a12 12 0 0 0 6.5 6.5L17 13l4 1.5v3A2.5 2.5 0 0 1 18.5 20 15.5 15.5 0 0 1 4 5.5 2.5 2.5 0 0 1 6.5 3z"/></svg></span>
+          <div>
+            <h5>التليفون والواتساب</h5>
+            <p><a href="tel:+201000000000" dir="ltr">0100 000 0000</a><small>من ١٢ الظهر لحد ١٢ بالليل</small></p>
+          </div>
+        </div>
+        <div class="contact__row">
+          <span class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <div>
+            <h5>المواعيد</h5>
+            <p>كل يوم · ١٢ الظهر — ١٢ بالليل<small>السطح من ٦ المغرب لحد ٢ بالليل</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <div class="wrap foot__in">
+      <b>عمارة</b>
+      <span>الصور من Pexels بترخيص مجاني · الأسماء والأسعار على الصفحة للعرض</span>
+      <span>وسط البلد، القاهرة</span>
+    </div>
+  </footer>
+</section>
+
+<script src="app.js" defer></script>
+</body>
+</html>
